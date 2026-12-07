@@ -89,8 +89,8 @@ http://localhost:8000
 
 PKBM Hardiansyah Cerdasio
 - Lokasi: Sawangan, Depok
-- WhatsApp: 0812-3456-7890
-- Email: info@pkbmhc.id
+- WhatsApp: -
+- Email: -
 
 ## Lisensi
 
